@@ -26,3 +26,5 @@ Deploy the wisecow application as a k8s app
 1. Github repo containing the app with corresponding dockerfile, k8s manifest, any other artifacts needed.
 2. Github repo with corresponding github action.
 3. Github repo should be kept private and the access should be enabled for following github IDs: nyrahul
+
+## Everything is done , CI-CD working fine except before the final rollout because the cluster is running locally not hosted on any cloud provider so it is unable to find the tls cert and everything before the final rollout.
